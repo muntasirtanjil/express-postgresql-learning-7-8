@@ -6,7 +6,7 @@ export const pool = new Pool({
 })
 // console.log(pool)
 
- export const initDB = async () => {
+export const initDB = async () => {
     try {
         await pool.query(`
           CREATE TABLE IF NOT EXISTS users (
@@ -22,6 +22,23 @@ export const pool = new Pool({
           );
             
             `);
+
+        await pool.query(`
+                CREATE TABLE IF NOT EXISTS profile (
+                id SERIAL PRIMARY KEY,
+                user_id INT UNIQUE REFERENCES users(id) ON DELETE CASCADE,
+                bio TEXT , 
+                address TEXT , 
+                phone VARCHAR (15),
+                gender VARCHAR (15),
+                
+                create_At TIMESTAMP DEFAULT NOW(),
+                updated_At TIMESTAMP DEFAULT NOW()
+
+
+
+                )
+                `)
         console.log("database connected successfully")
     } catch (error) {
         console.log(error)
