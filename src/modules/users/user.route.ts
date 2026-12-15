@@ -3,10 +3,11 @@ import { userController } from "./user.controller.js";
 import { pool } from "../../db/index.js";
 const router = Router();
 
+
 //  /api/v1/users
 router.post("/", userController.createUser);
 
-router.get("/", userController.getAllUser);
+router.get("/",auth, userController.getAllUser);
 
 router.get("/:id", userController.getSingleUser)
 

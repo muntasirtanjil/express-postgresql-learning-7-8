@@ -16,3 +16,13 @@ method : GET | URL : /api/v1/users | Time : 1797336219670
  method : GET | URL : /profiles | Time : 1797337975440 
 
  method : GET | URL : /profiles | Time : 1797337975477 
+
+ method : GET | URL : / | Time : 1797338694845 
+
+ method : GET | URL : /api/v1/users | Time : 1797338700371 
+
+ method : GET | URL : /api/v1/users | Time : 1797338702628 
+
+ method : GET | URL : /api/v1/users | Time : 1797338753572 
+
+ method : GET | URL : /api/v1/users | Time : 1797338763442 
