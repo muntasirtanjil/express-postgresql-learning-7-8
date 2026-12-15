@@ -1,0 +1,18 @@
+method : GET | URL : /api/v1/users | Time : 1797336219670
+ method : GET | URL : / | Time : 1797336286667 
+
+ method : GET | URL : / | Time : 1797337401041 
+
+ method : GET | URL : /api/v1/users/1 | Time : 1797337409202 
+
+ method : GET | URL : /profiles | Time : 1797337925333 
+
+ method : GET | URL : /profile | Time : 1797337929928 
+
+ method : GET | URL : /profile | Time : 1797337948427 
+
+ method : GET | URL : /profiles | Time : 1797337972950 
+
+ method : GET | URL : /profiles | Time : 1797337975440 
+
+ method : GET | URL : /profiles | Time : 1797337975477 

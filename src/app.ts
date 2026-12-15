@@ -4,9 +4,15 @@ import config from "./config/index.js";
 import { pool } from "./db/index.js";
 import { userRouter } from "./modules/users/user.route.js";
 import { profileRoute } from "./modules/profile/profile.route.js";
+import { authRoute } from "./modules/auth/auth.route.js";
+import fs from "fs"
+import logger from "./middleware/logger.js";
 
 app.use(express.json())
 app.use(express.urlencoded())
+
+app.use(logger);
+
 
 
 app.get("/", (req: Request, res: Response) => {
@@ -22,7 +28,8 @@ app.get("/", (req: Request, res: Response) => {
 })
 
 app.use("/api/v1/users", userRouter)
-app.use("/api/v1/profiles", profileRoute)
+app.use("/api/v1/profiles", profileRoute);
+app.use("/api/v1/auth", authRoute)
 
 
 
