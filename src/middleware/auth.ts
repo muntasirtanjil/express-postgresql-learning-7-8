@@ -37,8 +37,9 @@ const auth = async (req: Request, res: Response, next: NextFunction) => {
 
     // console.log(req.body) { req : body : "", user : ""}
     req.user = decode;
+    console.log(req)
 
-
+console.log(req)
     next();
 
 }
